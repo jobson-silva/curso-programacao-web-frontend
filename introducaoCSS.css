@@ -1,0 +1,26 @@
+body{
+    background-color: blanchedalmond;
+}
+
+h1{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-style: italic;
+    text-align: center;
+    text-decoration: underline;
+}
+
+p{
+    text-indent: 25px;
+    font-size: 25px;
+    text-align: left;
+    color: black;
+    /* font-variant: small-caps; */
+}
+
+
+.destaque{
+    color: blue;
+    font-weight: bold;
+}
